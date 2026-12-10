@@ -9,7 +9,7 @@ from contextlib import asynccontextmanager, suppress
 from importlib import resources as impresources
 from typing import Annotated, Any
 
-import orjson
+import meteorjson as orjson
 import uvicorn
 from fastapi import FastAPI, Header, Query, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
